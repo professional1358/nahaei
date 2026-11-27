@@ -1,0 +1,17 @@
+{
+  "storeName": "فروشگاه لالیک",
+  "description": "محصولات برند واصل",
+  "heroEyebrow": "فروشگاه آنلاین",
+  "heroTitle": "ضمانت اصل و با کیفیت بودن کالا",
+  "heroDescription": "محصولات ما را مشاهده و انتخاب کنید.",
+  "logo": "assets/images/branding/images.jpg",
+  "banner": "assets/images/branding/images (1).jpg",
+  "telegramUsername": "f2g2h",
+  "currency": "تومان",
+  "priceIncreasePercent": 10,
+  "backgroundColor": "#f6f7f8",
+  "surfaceColor": "#ffffff",
+  "textColor": "#20262c",
+  "primaryColor": "#263746",
+  "accentColor": "#d6a85f"
+}

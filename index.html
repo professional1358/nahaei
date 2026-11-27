@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="فروشگاه آنلاین">
+  <title>فروشگاه من</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="./">
+      <img id="store-logo" class="logo" alt="لوگوی فروشگاه" hidden>
+      <span id="store-name">فروشگاه من</span>
+    </a>
+    <p id="store-description" class="store-description"></p>
+    <button id="cart-open" class="cart-button" type="button">سبد خرید <span id="cart-count">۰</span></button>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero" hidden>
+      <img id="hero-image" alt="بنر فروشگاه">
+    </section>
+
+    <section class="intro">
+      <p id="hero-eyebrow" class="eyebrow"></p>
+      <h1 id="hero-title">به فروشگاه ما خوش آمدید</h1>
+      <p id="hero-description"></p>
+    </section>
+
+    <section class="filters">
+      <input id="search" type="search" placeholder="جستجوی محصول..." aria-label="جستجوی محصول">
+      <div id="categories" class="categories"></div>
+    </section>
+
+    <section id="products" class="products" aria-live="polite"></section>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel" hidden>
+    <div class="cart-head">
+      <h2>سبد خرید</h2>
+      <button id="cart-close" class="quiet-button" type="button">بستن</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-summary">
+      <strong>جمع کل: <span id="cart-total">۰</span></strong>
+      <button id="checkout" class="primary-button" type="button">ادامه سفارش در تلگرام</button>
+      <small>متن سفارش در تلگرام باز می‌شود؛ ارسال نهایی را خودتان انجام می‌دهید.</small>
+    </div>
+  </aside>
+
+  <footer><span id="footer-name">فروشگاه من</span></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
